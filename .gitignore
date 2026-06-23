@@ -1,0 +1,7 @@
+
+.idea/
+__pycache__/
+credentials.json
+token.json
+.weekly_report_state.json
+reports/

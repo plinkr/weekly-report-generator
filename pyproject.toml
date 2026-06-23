@@ -1,0 +1,11 @@
+[project]
+name = "weekly-report-generator"
+version = "0.1.0"
+description = "Generates and sends a weekly development .docx report from a git repo that uses conventional commits"
+requires-python = ">=3.13"
+dependencies = [
+    "python-docx",
+    "google-api-python-client",
+    "google-auth-httplib2",
+    "google-auth-oauthlib",
+]
